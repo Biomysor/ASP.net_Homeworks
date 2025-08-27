@@ -1,0 +1,12 @@
+﻿1, Mobile Phone, 600, Has good camera and new Gen CPU, 50, pc
+2, Laptop, 600, New RTX Graphic card and 2K display also has 1TB SSD 2.0, 10, pc
+3, Keyboard, 35, Very good switches, 4, pc
+4, Mouse, 30, Light and Dpi from 200 to 8000, 12, pc
+5, Pen, 1, Good pen, 2, office
+6, PC, 1200, New Gen Ryzen CPU 32GB RAM RTX 5070, 0, pc
+7, TV, 600, QLED technology, 4, office
+8, Headpones, 50, very deep bass, 25, pc
+9, Game Console, 500, new Console ccame out at 2025, 1, pc
+10, Monitor, 400, OLED technology, 5, pc
+11, Electronic Book, 100, very comfortable to use long time of battery, 40, office
+12, Tablet, 300, Has AI assistant, 32, pc

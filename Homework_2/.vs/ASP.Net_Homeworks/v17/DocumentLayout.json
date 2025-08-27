@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\task2\\controllers\\calccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|solutionrelative:task2\\controllers\\calccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\task2\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|solutionrelative:task2\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\task2\\views\\calc\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|solutionrelative:task2\\views\\calc\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\asp.net_homeworks\\task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|solutionrelative:asp.net_homeworks\\task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\task2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|solutionrelative:task2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\task2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|solutionrelative:task2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\task2\\models\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|solutionrelative:task2\\models\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679655FB-2654-448E-BAB1-CD04CFB7A722}|Task2\\Task2.csproj|solutionrelative:task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\asp.net_homeworks\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|solutionrelative:asp.net_homeworks\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\asp.net_homeworks\\views\\product\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|solutionrelative:asp.net_homeworks\\views\\product\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\asp.net_homeworks\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|solutionrelative:asp.net_homeworks\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\asp.net_homeworks\\models\\productreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|solutionrelative:asp.net_homeworks\\models\\productreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\asp.net_homeworks\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|solutionrelative:asp.net_homeworks\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|c:\\users\\misha\\source\\repos\\asp.net_homeworks\\homework_2\\asp.net_homeworks\\app_data\\data.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FE6FD75B-7EB6-400A-8BAF-3699F96303C7}|ASP.Net_Homeworks\\ASP.Net_Homeworks.csproj|solutionrelative:asp.net_homeworks\\app_data\\data.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Views\\Calc\\Result.cshtml",
+              "RelativeDocumentMoniker": "Task2\\Views\\Calc\\Result.cshtml",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Views\\Calc\\Result.cshtml",
+              "RelativeToolTip": "Task2\\Views\\Calc\\Result.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T13:03:54.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalcController.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Controllers\\CalcController.cs",
+              "RelativeDocumentMoniker": "Task2\\Controllers\\CalcController.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Controllers\\CalcController.cs",
+              "RelativeToolTip": "Task2\\Controllers\\CalcController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:51:52.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Task2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Task2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:42:25.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Startup.cs",
+              "RelativeDocumentMoniker": "Task2\\Startup.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Startup.cs",
+              "RelativeToolTip": "Task2\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:40:10.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Task1.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Task1.cs",
+              "RelativeDocumentMoniker": "ASP.Net_Homeworks\\Task1.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Task1.cs",
+              "RelativeToolTip": "ASP.Net_Homeworks\\Task1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T10:45:00.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Task2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Task2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T12:43:46.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Models\\Calculation.cs",
+              "RelativeDocumentMoniker": "Task2\\Models\\Calculation.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Models\\Calculation.cs",
+              "RelativeToolTip": "Task2\\Models\\Calculation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:43:16.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Program.cs",
+              "RelativeDocumentMoniker": "Task2\\Program.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\Task2\\Program.cs",
+              "RelativeToolTip": "Task2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:17:01.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductReader.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Models\\ProductReader.cs",
+              "RelativeDocumentMoniker": "ASP.Net_Homeworks\\Models\\ProductReader.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Models\\ProductReader.cs",
+              "RelativeToolTip": "ASP.Net_Homeworks\\Models\\ProductReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T10:50:59.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Views\\Product\\List.cshtml",
+              "RelativeDocumentMoniker": "ASP.Net_Homeworks\\Views\\Product\\List.cshtml",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Views\\Product\\List.cshtml",
+              "RelativeToolTip": "ASP.Net_Homeworks\\Views\\Product\\List.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T10:54:05.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ASP.Net_Homeworks\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ASP.Net_Homeworks\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwBEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T10:54:51.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "ASP.Net_Homeworks\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "ASP.Net_Homeworks\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T11:05:28.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ASP.Net_Homeworks\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\Models\\Product.cs",
+              "RelativeToolTip": "ASP.Net_Homeworks\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T10:50:18.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "data.txt",
+              "DocumentMoniker": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\App_Data\\data.txt",
+              "RelativeDocumentMoniker": "ASP.Net_Homeworks\\App_Data\\data.txt",
+              "ToolTip": "C:\\Users\\misha\\source\\repos\\ASP.Net_Homeworks\\Homework_2\\ASP.Net_Homeworks\\App_Data\\data.txt",
+              "RelativeToolTip": "ASP.Net_Homeworks\\App_Data\\data.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-27T10:46:38.876Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
