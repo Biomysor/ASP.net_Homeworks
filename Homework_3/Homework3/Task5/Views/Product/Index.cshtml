@@ -1,0 +1,68 @@
+﻿@model List<Task5.Models.ProductModel>
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Список продуктів</title>
+    <style>
+        table { border-collapse: collapse; width: 50%; }
+        th, td { border: 1px solid #333; padding: 5px; text-align: left; }
+    </style>
+</head>
+<body>
+    <h1>Список продуктів (строго типізоване View)</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var product in Model)
+            {
+                <tr>
+                    <td>@product.Id</td>
+                    <td>@product.Name</td>
+                    <td>@product.Price</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h1>Список продуктів (через ViewBag)</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            @{
+                var productsFromViewBag = ViewBag.Products as List<Task5.Models.ProductModel>;
+                if (productsFromViewBag != null)
+                {
+                    foreach (var product in productsFromViewBag)
+                    {
+                        <tr>
+                            <td>@product.Id</td>
+                            <td>@product.Name</td>
+                            <td>@product.Price</td>
+                        </tr>
+                    }
+                }
+            }
+        </tbody>
+    </table>
+</body>
+</html>
+

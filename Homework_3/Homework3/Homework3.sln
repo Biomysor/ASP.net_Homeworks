@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework3", "Homework3\Homework3.csproj", "{4C3D6D77-0DE9-4687-A086-315B68248A44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleApp", "SampleApp\SampleApp.csproj", "{FB669827-7DCF-4D55-94BD-33DA7A145C68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task5", "Task5\Task5.csproj", "{1C7A056D-F083-4BC5-AD21-0B966149EF6B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C3D6D77-0DE9-4687-A086-315B68248A44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C3D6D77-0DE9-4687-A086-315B68248A44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C3D6D77-0DE9-4687-A086-315B68248A44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C3D6D77-0DE9-4687-A086-315B68248A44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB669827-7DCF-4D55-94BD-33DA7A145C68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB669827-7DCF-4D55-94BD-33DA7A145C68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB669827-7DCF-4D55-94BD-33DA7A145C68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB669827-7DCF-4D55-94BD-33DA7A145C68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C7A056D-F083-4BC5-AD21-0B966149EF6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C7A056D-F083-4BC5-AD21-0B966149EF6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C7A056D-F083-4BC5-AD21-0B966149EF6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C7A056D-F083-4BC5-AD21-0B966149EF6B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E6D3C552-5992-4099-86C1-B8724B2C92CC}
+	EndGlobalSection
+EndGlobal

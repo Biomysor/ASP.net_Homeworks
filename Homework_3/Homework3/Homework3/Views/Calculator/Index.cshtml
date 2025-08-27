@@ -1,0 +1,77 @@
+﻿@model Homework3.Models.CalculatorModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Calculator</title>
+</head>
+<body>
+    <style>
+        body
+        {
+            background-color:cadetblue;
+
+        }
+        h2, h3
+        {
+            color: black;
+            text-align: center;
+        }
+        form
+        {
+            text-align:center;
+            border-block: dashed;
+            margin: 10px;
+            padding: 10px;
+            font-size: large;
+        }
+        button
+        {
+            margin: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: antiquewhite;
+            transition: transform 0.2s ease;
+        }
+        button:hover
+        {
+            transform: scale(1.2);
+        }
+    </style>
+    <h2>Калькулятор</h2>
+
+    <form asp-controller="Calculator" asp-action="Index" method="post" id="Myform">
+        <div>
+            <label>Перший операнд:</label>
+            <input placeholder="Введіть перший операнд" asp-for="CalculatorModel" name="Operand1" type="number" step="any" />
+        </div>
+        <div>
+            <label>Другий операнд:</label>
+            <input placeholder="Введіть другий операнд" asp-for="CalculatorModel" name="Operand2" type="number" step="any" />
+        </div>
+
+        <div>
+            <button type="submit" name="Operation" value="Add">+</button>
+            <button type="submit" name="Operation" value="Sub">-</button>
+            <button type="submit" name="Operation" value="Mul">*</button>
+            <button type="submit" name="Operation" value="Div">/</button>
+        </div>
+    </form>
+    @if (ViewBag.Error != null)
+    {
+        <p style="color:red">@ViewBag.Error</p>
+    }
+    @if (!string.IsNullOrEmpty(Model.Operation))
+    {
+        <h3>Результатом @Model.Operand1 @Model.Operation @Model.Operand2: @Model.Result</h3>
+    }
+    <a href="/Info/Info">Перейти до завдання 2</a>
+
+</body>
+</html>
+
+
